@@ -1,0 +1,12 @@
+pywebview
+yfinance
+ccxt
+pandas
+numpy
+requests
+beautifulsoup4
+openpyxl
+matplotlib
+mplfinance
+# macOS native window appearance (optional):
+# pyobjc-framework-Cocoa
